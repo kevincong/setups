@@ -14,10 +14,9 @@ brew bundle dump --force --file=Brewfile
 Everything to reinstall on a fresh machine: apps, CLI/dev tools, language runtimes, and config.
 
 ## Software (see `Brewfile`)
-- Apps: Chrome, Spotify, Sublime Text, IntelliJ IDEA CE, PyCharm, VS Code, Claude, Zoom, Webex, WhatsApp, Ollama
-- CLI: gh, gitleaks, python 3.13/3.14
-- Apple apps from App Store: GarageBand, iMovie, Keynote, Numbers, Pages, Kindle
-- Manual downloads (not in Homebrew): Omnissa Horizon Client, Questrade IQ Edge, Trader Workstation (IBKR)
+- Apps: Chrome, Spotify, Sublime Text, IntelliJ IDEA CE, PyCharm, VS Code, Claude, Zoom, WhatsApp, Ollama
+- CLI: gh, gitleaks, python 3.14
+- Manual downloads (not in Homebrew): Omnissa Horizon Client, Trader Workstation (IBKR), Kindle (App Store)
 - Built in: Safari, git (via Xcode Command Line Tools)
 
 ## Config to restore
