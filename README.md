@@ -14,10 +14,10 @@ brew bundle dump --force --file=Brewfile
 Everything to reinstall on a fresh machine: apps, CLI/dev tools, language runtimes, and config.
 
 ## Apps
-- Chrome, Spotify, Sublime Text, IntelliJ IDEA, PyCharm, VirtualBox
+- Chrome, Spotify, Sublime Text, IntelliJ IDEA, PyCharm
 
 ## CLI and dev tools
-- git + GitHub CLI (`gh`), Docker, kubectl, minikube, helm, vim, maven
+- git + GitHub CLI (`gh`), kubectl, minikube, helm, vim, maven
 
 ## Language runtimes (to confirm)
 - JDK (needed by maven and IntelliJ), Python (PyCharm), Node (if used)
@@ -29,7 +29,5 @@ Everything to reinstall on a fresh machine: apps, CLI/dev tools, language runtim
 
 ## Manual steps after install
 - [ ] `gh auth login`
-- [ ] Launch Docker Desktop once to finish setup
-- [ ] Allow VirtualBox kernel extension in System Settings > Privacy & Security
 - [ ] Sign in to Chrome, Spotify, JetBrains (licenses)
 - [ ] Restore SSH keys, set git identity

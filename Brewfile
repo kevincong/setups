@@ -21,5 +21,4 @@ cask "spotify"
 cask "sublime-text"
 cask "intellij-idea"    # or intellij-idea-ce
 cask "pycharm"          # or pycharm-ce
-cask "virtualbox"
-cask "docker-desktop"   # Docker Engine + CLI
+# cask "docker-desktop"  # optional
