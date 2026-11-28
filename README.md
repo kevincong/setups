@@ -24,7 +24,7 @@ Everything to reinstall on a fresh machine: apps, CLI/dev tools, language runtim
 - Shell: `dotfiles/` holds `.zshrc`, `.zprofile`, `.zshenv` (template only; set `SEC_USER_AGENT` yourself) and `.npmrc`. `link-dotfiles.sh` symlinks them (run by bootstrap).
 - `~/.config/git/` (git config and global ignore; there is no `~/.gitconfig`), `~/.config/gh/config.yml`
 - `~/.claude/` settings, VS Code extensions (list with `ls ~/.vscode/extensions`)
-- Never commit: `~/.ssh`, `~/.claude.json`, `~/.npmrc` tokens, `~/.config/gh/hosts.yml`, `~/.config/Questrade`, `~/.aws-sam`
+- Never commit: `~/.ssh`, `~/.claude.json`, `~/.npmrc` tokens, `~/.config/gh/hosts.yml`, `~/.aws-sam`
 
 ## Manual steps after install
 - [ ] `gh auth login`
