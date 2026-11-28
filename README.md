@@ -13,14 +13,12 @@ brew bundle dump --force --file=Brewfile
 
 Everything to reinstall on a fresh machine: apps, CLI/dev tools, language runtimes, and config.
 
-## Apps
-- Chrome, Spotify, Sublime Text, IntelliJ IDEA, PyCharm
-
-## CLI and dev tools
-- git + GitHub CLI (`gh`), kubectl, minikube, helm, vim, maven
-
-## Language runtimes (to confirm)
-- JDK (needed by maven and IntelliJ), Python (PyCharm), Node (if used)
+## Software (see `Brewfile`)
+- Apps: Chrome, Spotify, Sublime Text, IntelliJ IDEA CE, PyCharm, VS Code, Claude, Zoom, Webex, WhatsApp, Ollama
+- CLI: gh, gitleaks, python 3.13/3.14
+- Apple apps from App Store: GarageBand, iMovie, Keynote, Numbers, Pages, Kindle
+- Manual downloads (not in Homebrew): Omnissa Horizon Client, Questrade IQ Edge, Trader Workstation (IBKR)
+- Built in: Safari, git (via Xcode Command Line Tools)
 
 ## Config to restore
 - `~/.gitconfig`, `~/.vimrc`, shell rc, `~/.m2/settings.xml`, `~/.kube/config`
