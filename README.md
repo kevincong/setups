@@ -22,8 +22,9 @@ Everything to reinstall on a fresh machine: apps, CLI/dev tools, language runtim
 
 ## Config to restore
 - Shell: `~/.zshrc`, `~/.zprofile`, `~/.zshenv`, `~/.profile`
-- `~/.config/` (check contents), `~/.claude/` settings, VS Code extensions (`code --list-extensions`)
-- Never commit: `~/.ssh`, `~/.claude.json`, `~/.npmrc` tokens, `~/.config/gh/hosts.yml`, `~/.aws-sam`
+- `~/.config/git/` (git config and global ignore; there is no `~/.gitconfig`), `~/.config/gh/config.yml`
+- `~/.claude/` settings, VS Code extensions (list with `ls ~/.vscode/extensions`)
+- Never commit: `~/.ssh`, `~/.claude.json`, `~/.npmrc` tokens, `~/.config/gh/hosts.yml`, `~/.config/Questrade`, `~/.aws-sam`
 - Add `export PATH="$HOME/.npm-global/bin:$PATH"` to `.zshrc`
 
 ## Manual steps after install
