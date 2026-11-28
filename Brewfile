@@ -5,7 +5,9 @@
 brew "gh"
 brew "gitleaks"
 brew "python@3.14"
-brew "node"              # npm globals below; your current node was not installed via brew
+brew "node"              # npm globals below; current node is a nodejs.org pkg
+brew "aws-sam-cli"       # current sam is at /usr/local/bin (pkg installer)
+brew "elan-init"         # Lean toolchain manager; current one is ~/.elan
 
 # --- Apps (casks) ---
 cask "google-chrome"

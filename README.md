@@ -15,7 +15,7 @@ Everything to reinstall on a fresh machine: apps, CLI/dev tools, language runtim
 
 ## Software (see `Brewfile`)
 - Apps: Chrome, Spotify, Sublime Text, IntelliJ IDEA CE, PyCharm, VS Code, Claude, Zoom, WhatsApp, Ollama
-- CLI: gh, gitleaks, python 3.14, node
+- CLI: gh, gitleaks, python 3.14, node, aws-sam-cli, elan
 - npm globals (`npm-globals.txt`): claude-code, openclaw
 - Manual downloads (not in Homebrew): Omnissa Horizon Client, Trader Workstation (IBKR), Kindle (App Store)
 - Built in: Safari, git (via Xcode Command Line Tools)
