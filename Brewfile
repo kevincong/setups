@@ -5,6 +5,7 @@
 brew "gh"
 brew "gitleaks"
 brew "python@3.14"
+brew "node"              # npm globals below; your current node was not installed via brew
 
 # --- Apps (casks) ---
 cask "google-chrome"

@@ -10,9 +10,8 @@ fi
 
 brew bundle --file=Brewfile
 
-# Make the Homebrew JDK visible to the system
-if [ -d "$(brew --prefix openjdk)/libexec/openjdk.jdk" ]; then
-  sudo ln -sfn "$(brew --prefix openjdk)/libexec/openjdk.jdk" /Library/Java/JavaVirtualMachines/openjdk.jdk
-fi
+# npm globals, installed to ~/.npm-global (no sudo)
+npm config set prefix "$HOME/.npm-global"
+xargs -n1 npm install -g < npm-globals.txt
 
 echo "Done. Now work through the manual steps in README.md."

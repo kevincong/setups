@@ -15,14 +15,16 @@ Everything to reinstall on a fresh machine: apps, CLI/dev tools, language runtim
 
 ## Software (see `Brewfile`)
 - Apps: Chrome, Spotify, Sublime Text, IntelliJ IDEA CE, PyCharm, VS Code, Claude, Zoom, WhatsApp, Ollama
-- CLI: gh, gitleaks, python 3.14
+- CLI: gh, gitleaks, python 3.14, node
+- npm globals (`npm-globals.txt`): claude-code, openclaw
 - Manual downloads (not in Homebrew): Omnissa Horizon Client, Trader Workstation (IBKR), Kindle (App Store)
 - Built in: Safari, git (via Xcode Command Line Tools)
 
 ## Config to restore
-- `~/.gitconfig`, `~/.vimrc`, shell rc, `~/.m2/settings.xml`, `~/.kube/config`
-- SSH/GPG keys: restore from backup, never commit
-- IDE settings: use Settings Sync / Chrome sync
+- Shell: `~/.zshrc`, `~/.zprofile`, `~/.zshenv`, `~/.profile`
+- `~/.config/` (check contents), `~/.claude/` settings, VS Code extensions (`code --list-extensions`)
+- Never commit: `~/.ssh`, `~/.claude.json`, `~/.npmrc` tokens, `~/.config/gh/hosts.yml`, `~/.aws-sam`
+- Add `export PATH="$HOME/.npm-global/bin:$PATH"` to `.zshrc`
 
 ## Manual steps after install
 - [ ] `gh auth login`
