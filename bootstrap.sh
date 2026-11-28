@@ -10,8 +10,9 @@ fi
 
 brew bundle --file=Brewfile
 
+./link-dotfiles.sh
+
 # npm globals, installed to ~/.npm-global (no sudo)
-npm config set prefix "$HOME/.npm-global"
 xargs -n1 npm install -g < npm-globals.txt
 
 echo "Done. Now work through the manual steps in README.md."
